@@ -1,6 +1,6 @@
-:HL["/denjeno-preview/_next/static/chunks/1u_8u81v73s6a.css","style"]
+:HL["/_next/static/chunks/0w30xu3k477j5.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"wardrobe-planner","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"tools","h":96,"c":"$Q2"}]]
-0:{"b":"QB20b7Lfo30iWxMokuk0p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"lV4wxfOXDB4j23WNOT7y1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
