@@ -1,9 +1,3 @@
-User-Agent: Googlebot
-User-Agent: GPTBot
-User-Agent: ClaudeBot
-User-Agent: Google-Extended
-User-Agent: PerplexityBot
 User-Agent: *
-Allow: /
+Disallow: /
 
-Sitemap: https://www.denjeno.com/sitemap.xml
